@@ -78,38 +78,6 @@ XYBRA turns ideas into execution: AI agents collaborate, make decisions, manage 
 3. **Models, agents and workflows** collaborate to execute it.
 4. **You get the result**, with minimal human intervention.
 
-## 🚀 Getting Started
-
-> 🛠️ Replace the placeholders below with your actual setup details.
-
-### Prerequisites
-
-- List required runtimes, accounts or API keys here (e.g. Node.js, Python, Docker).
-
-### Installation
-
-```bash
-# Clone the repository
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
-
-# Install dependencies
-# <your install command here>
-```
-
-### Configuration
-
-```bash
-# Copy the example environment file and add your keys
-cp .env.example .env
-```
-
-### Run
-
-```bash
-# <your start command here>
-```
-
 ## 🎬 Demo
 
 <div align="center">
@@ -161,8 +129,8 @@ Distributed under the license of your choice. See `LICENSE` for details.
 |---|---|
 | 🏢 **Company** | AEVORYN TECHNOLOGIES |
 | 🤖 **Product** | XYBRA AI |
-| 🌐 **Website** | _add link_ |
-| ✉️ **Email** | _add email_ |
+| 🌐 **Website** | https://aevoryn.in|
+| ✉️ **Email** | contact@aevoryntech.in |
 
 <div align="center">
 
