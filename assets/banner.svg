@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05060f"/><stop offset="0.5" stop-color="#0b1030"/><stop offset="1" stop-color="#1a0b3a"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00e5ff"><animate attributeName="stop-color" values="#00e5ff;#8b5cf6;#00e5ff" dur="6s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#8b5cf6"><animate attributeName="stop-color" values="#8b5cf6;#00e5ff;#8b5cf6" dur="6s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <g stroke="#ffffff" stroke-opacity="0.05">
+    <path d="M0 80H1200M0 160H1200M0 240H1200M200 0V320M400 0V320M600 0V320M800 0V320M1000 0V320"/>
+  </g>
+  <!-- network nodes -->
+  <g stroke="#00e5ff" stroke-opacity="0.25" fill="none">
+    <path d="M60 60L180 140L120 260M180 140L300 90M1140 70L1020 150L1090 260M1020 150L900 100"/>
+  </g>
+  <g fill="#00e5ff">
+    <circle cx="60" cy="60" r="4"><animate attributeName="opacity" values="1;.2;1" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="180" cy="140" r="5"><animate attributeName="opacity" values=".2;1;.2" dur="2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="120" cy="260" r="4"><animate attributeName="opacity" values="1;.2;1" dur="3.5s" repeatCount="indefinite"/></circle>
+    <circle cx="300" cy="90" r="4"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle>
+  </g>
+  <g fill="#8b5cf6">
+    <circle cx="1140" cy="70" r="4"><animate attributeName="opacity" values="1;.2;1" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="1020" cy="150" r="5"><animate attributeName="opacity" values=".2;1;.2" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="1090" cy="260" r="4"><animate attributeName="opacity" values="1;.2;1" dur="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="900" cy="100" r="4"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
+  </g>
+  <!-- logo mark -->
+  <g transform="translate(600 78)" filter="url(#glow)">
+    <circle r="34" fill="none" stroke="url(#g)" stroke-width="2" stroke-dasharray="6 8">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M-16 -16L16 16M16 -16L-16 16" stroke="url(#g)" stroke-width="6" stroke-linecap="round"/>
+    <circle r="5" fill="#fff"><animate attributeName="r" values="4;7;4" dur="2s" repeatCount="indefinite"/></circle>
+  </g>
+  <text x="600" y="190" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="78" font-weight="800" letter-spacing="14" fill="url(#g)" filter="url(#glow)">XYBRA AI</text>
+  <text x="600" y="232" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="22" letter-spacing="6" fill="#c7d2fe" fill-opacity="0.9">THE AUTONOMOUS OPERATING SYSTEM</text>
+  <text x="600" y="276" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="15" letter-spacing="4" fill="#94a3b8">BY AEVORYN TECHNOLOGIES</text>
+  <rect x="0" y="316" width="1200" height="4" fill="url(#g)"/>
+</svg>
